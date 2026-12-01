@@ -25,32 +25,22 @@ nav_order: 3
 <div class="proj">
   <div class="proj-thumb"><img src="{{ '/assets/img/projects/gap.png' | relative_url }}" alt="GAP methodology: run each app on a real GPU and in gem5, then match profiler metrics against gem5 stats"></div>
   <div class="proj-body">
-    <h3>GAP: Correlating gem5's GPU Models with Real Hardware</h3>
-    <div class="proj-meta">HAL, UW–Madison · 2023–2024</div>
+    <h3>Fast and Accurate GPU Simulation in gem5</h3>
+    <div class="proj-meta">HAL, UW–Madison · 2023–present</div>
     <p>
-      GAP measures how closely gem5's AMD GPU models track real silicon. It runs the same applications on a real GPU and in gem5,
-      matches hardware profiler counters against simulator statistics, and produces a per-application comparison. We used it to find and
-      fix modeling gaps, bringing gem5's GPU models to within 1% of AMD Vega 20, MI200, and MI300 accelerators.
+      <strong>Accuracy (GAP):</strong> GAP measures how closely gem5's AMD GPU models track real silicon. It runs the same applications on a
+      real GPU and in gem5, matches hardware profiler counters against simulator statistics, and produces a per-application comparison. We
+      used it to find and fix modeling gaps, bringing gem5's GPU models to within 1% of AMD Vega 20, MI200, and MI300 accelerators.
+    </p>
+    <p>
+      <strong>Speed (CRIU checkpointing):</strong> Large ML workloads can take weeks of simulation just to reach their interesting regions.
+      Using CRIU (Checkpoint/Restore In Userspace) and AMD's ROCm stack, we capture the state of an application running on a real GPU and
+      restore that checkpoint in gem5, so simulation starts directly at the region of interest.
     </p>
     <div class="proj-links">
       <a class="btn btn-sm z-depth-0" role="button" href="https://research.cs.wisc.edu/hal/papers/vramadas-yarch24-GAP.pdf">Paper (YArch '24)</a>
       <a class="btn btn-sm z-depth-0" role="button" href="https://research.cs.wisc.edu/hal/papers/gem5Workshop23-gpuModelAccuracy.pdf">Paper (gem5 '23)</a>
-      <a class="btn btn-sm z-depth-0" role="button" href="https://www.gem5.org/assets/files/workshop-isca-2023/slides/closing-the-gap.pdf">Slides</a>
-    </div>
-  </div>
-</div>
-
-<div class="proj">
-  <div class="proj-thumb"><div class="proj-icon" aria-hidden="true"><i class="fa-solid fa-floppy-disk"></i></div></div>
-  <div class="proj-body">
-    <h3>Checkpointing Real GPU Workloads for gem5 with CRIU</h3>
-    <div class="proj-meta">HAL, UW–Madison · 2024–present</div>
-    <p>
-      Large ML workloads can take weeks of simulation just to reach their interesting regions. This project uses CRIU (Checkpoint/Restore In
-      Userspace) and AMD's ROCm stack to capture the state of an application running on a real GPU, then restores that checkpoint in gem5 so
-      simulation starts directly at the region of interest.
-    </p>
-    <div class="proj-links">
+      <a class="btn btn-sm z-depth-0" role="button" href="https://www.gem5.org/assets/files/workshop-isca-2023/slides/closing-the-gap.pdf">Slides (gem5 '23)</a>
       <a class="btn btn-sm z-depth-0" role="button" href="https://research.cs.wisc.edu/hal/papers/vramadas-oscar24-gem5GPUFS.pdf">Paper (OSCAR '24)</a>
     </div>
   </div>
