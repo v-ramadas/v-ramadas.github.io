@@ -31,3 +31,11 @@ My research focuses on **multi-chiplet module GPU architectures and systems**. <
 I'm a regular contributor to [gem5](https://www.gem5.org/), the open-source simulator widely used in computer architecture research. Much of my work improves the accuracy and full-system support of gem5's GPU models, and I helped run the gem5 tutorial at ISCA 2024.
 
 <!-- TODO (optional): "I'm on the job market for [industry research / faculty] positions starting [year]." -->
+
+#### Service
+
+- **Program Committee:** 6th gem5 Users' Workshop (ISCA 2025)
+- **Artifact Evaluation Committee:** OSDI 2026, CAIS 2026, ISCA 2026, ISPASS 2026, PACT 2026
+- **Organizing Committee:** gem5 Workshop and Tutorial (ISCA 2024)
+- **Executive Committee:** Student ACM Chapter, UW–Madison (2024–present)
+- **Board Member:** Indian Graduate Students' Association, UW–Madison (2025)
