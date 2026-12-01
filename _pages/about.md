@@ -37,5 +37,5 @@ I'm a regular contributor to [gem5](https://www.gem5.org/), the open-source simu
 - **Program Committee:** 6th gem5 Users' Workshop (ISCA 2025)
 - **Artifact Evaluation Committee:** OSDI 2026, CAIS 2026, ISCA 2026, ISPASS 2026, PACT 2026
 - **Organizing Committee:** gem5 Workshop and Tutorial (ISCA 2024)
-- **Executive Committee:** Student ACM Chapter, UW–Madison (2024–present)
+- **Executive Committee:** Student ACM Chapter, UW–Madison (2024–25)
 - **Board Member:** Indian Graduate Students' Association, UW–Madison (2025)
