@@ -2,7 +2,7 @@
 layout: default
 permalink: /blog/
 title: blog
-nav: true
+# nav: true  # hidden for now; uncomment to show in navbar
 nav_order: 1
 pagination:
   enabled: true

@@ -6,7 +6,7 @@ subtitle: PhD Candidate, Electrical & Computer Engineering, <a href="https://www
 
 profile:
   align: right
-  image: prof_pic.jpg        # put your photo at assets/img/prof_pic.jpg
+  # image: prof_pic.jpg        # put your photo at assets/img/prof_pic.jpg, then uncomment
   image_circular: false
   more_info: >
     <p>Heterogeneous Architectures Lab</p>
