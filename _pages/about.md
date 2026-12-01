@@ -30,6 +30,4 @@ My research focuses on **multi-chiplet module GPU architectures and systems**. <
 
 I'm a regular contributor to [gem5](https://www.gem5.org/), the open-source simulator widely used in computer architecture research. Much of my work improves the accuracy and full-system support of gem5's GPU models, and I helped run the gem5 tutorial at ISCA 2024.
 
-Before graduate school, I worked on pre-silicon verification using Accellera's Portable Stimulus Standard. <!-- TODO: confirm/add company and role. -->
-
 <!-- TODO (optional): "I'm on the job market for [industry research / faculty] positions starting [year]." -->
